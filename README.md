@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**URL**: https://fix-automaton-dash-h4pv.vercel.app/
 
 ## How can I edit this code?
 
